@@ -1,4 +1,4 @@
-v1.05 13-Nov-2026
+v1.06 07-Dec-2026
 
 # COGS 108: Data Science in Practice
 
@@ -73,7 +73,7 @@ Anonymous Course Feedback:  https://forms.gle/LVZA26UEkDquEnsW8
 | :---------------------------- | :----------- | :-----------------: | :--: | -------: |
 | **Individual coursework**     |              |                     |      |  **62%** |
 | Pre-course survey (#finaid)   | Individual   |          1          |  1%  |       1% |
-| Participation (or final exam) | Individual   |     29/35 sessions     |  –   |      25% |
+| Participation (or final exam) | Individual   |     6 or fewer absences     |  –   |      25% |
 | Lecture quizzes               | Individual   | 10 (lowest dropped) |  1%  |       9% |
 | Assignments                   | Individual   |          9          |  3%  |      27% |
 | **Final project**             |              |                     |      |  **38%** |
@@ -87,9 +87,9 @@ Anonymous Course Feedback:  https://forms.gle/LVZA26UEkDquEnsW8
 | Team evaluation survey        | Individual   |          1          |  1%  |       1% |
 | **Total**                     |              |                     |      | **100%** |
 
-Participation: full credit for attending 29 of the 35 possible lecture + discussion sessions. [There is a chance that this cutoff could be made more permissive (<29) at the end of the quarter, but it will *not* be made more strict. Students will be made aware of this change should it happen.]
+Participation: 0-6 absences will receive 25/25 points for participation; 7 absences will receive 20/25; 8 15/25; 9 10/25; 10+ 0/25
 
-**Final exam**: If a student does not earn their participation credit, they will be required to take an in-person, closed notes final exam at their assigned final exam time.
+**Final exam**: Any student is permitted to take the closed notes final exam. It can only help your grade. The higher score between participation and final exam will be used. Students who have received full participation (25/25) cannot improve their grade by taking the final.
 
 **Grades**: All grades will be released on Canvas. It is *your responsibility to check that your assignment was submitted, that your grade is accurate, and to get in touch if any are missing and/or you think there is a problem*.
 
@@ -190,7 +190,7 @@ Section begins week 2. You should try to attend the discussion section to which 
 
 ### Participation
 
-Participation will be tracked in lecture and discussion section via Google Form. Please bring a smartphone, tablet, or laptop to both lecture and discussion for Google Form completion. We will work to regularly update students about their participation. There will be 35 lectures/discussions for possible participation this quarter (27 lectures; 8 discussions). To receive full credit for participation, you must attend and participate in 29 lecture/discussion sections. Leture participation requires responding to half (>=50%) of the Forms used in a given day's lecture. Students who do not earn participation credit will be required to take the closed notes, in-person final exam. Partial credit for participation will be considered toward the end of the term and students will have the information they need to determine if they'll have to take the final exam.
+Participation will be tracked in lecture and discussion section via Google Form. Please bring a smartphone, tablet, or laptop to both lecture and discussion for Google Form completion. We will work to regularly update students about their participation. Students are permitted 6 absences for any reason - we do not distinguish between excused vs. unexcused absences. Leture participation requires responding to half (>=50%) of the Forms used in a given day's lecture. Students who do not earn participation credit will be required to take the closed notes, in-person final exam.
 
 ### Final Exam
 
@@ -323,7 +323,7 @@ In the vast majority of groups, all individuals will receive the same score for 
 
 
 \* indicates group submission. All other assignments/quizzes/surveys are completed & submitted individually.  
-† Group oral exams will take place during lecture time in Week 10. Students will sign up for a time slot later in the quarter. Additionally, there will be two pre-recorded guest lectures that students will be required to watch and interact with during week 10. These will count toward particpation.
+† Group oral exams will take place during lecture time in Week 10. Students will sign up for a time slot later in the quarter. Additionally, there will be two pre-recorded guest lectures that students will be required to watch and interact with during week 10. These will count toward participation.
 
 ---
 
